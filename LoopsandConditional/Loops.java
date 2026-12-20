@@ -69,5 +69,20 @@ public class Loops {
             }
             System.out.println();
         }
+
+        //Switch 
+        String day = "Sunday";
+        switch (day) {
+            case "Sunday":
+                System.out.println("Wake at 6 am");
+                break;
+            case "Saturday":
+                System.out.println("Wake at 6 am");
+                break;
+        
+            default:
+                System.out.println("Wake at 5.30 am");
+                break;
+        }
     }
 }
