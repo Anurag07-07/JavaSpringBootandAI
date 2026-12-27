@@ -1,0 +1,8 @@
+/**
+ * 
+ * 
+ * AccessSpecifier
+ */
+public class AccessSpecifier {
+    
+}
