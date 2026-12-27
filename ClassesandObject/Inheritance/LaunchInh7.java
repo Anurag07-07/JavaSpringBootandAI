@@ -13,6 +13,7 @@ class Animal
 	}
 	
 }
+
 class Deer extends Animal
 {
 	
@@ -33,6 +34,7 @@ class Deer extends Animal
 		System.out.println("Show of Deer");
 	}
 }
+
 public class LaunchInh7 
 {
 	public static void main(String[] args) 
